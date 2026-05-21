@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.env
+venv/
+*.log
+
+# Node
+node_modules/
+dist/
+.vite/
+
+# Logs
+logs/
+*.pid
+
+# System
+.DS_Store
+*.bak*
+*.bak_excel_inject
+
+# Secrets (never push passwords)
+*.env
+.env.local
+.env.production
